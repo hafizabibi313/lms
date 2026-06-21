@@ -1,0 +1,18 @@
+/* NotFound — page-specific styles */
+.notfound-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+}
+
+.notfound-inner {
+  text-align: center;
+  padding: 40px;
+}
+
+.notfound-icon { font-size: 72px; margin-bottom: 16px; }
+.notfound-code { font-size: 56px; font-weight: 800; color: var(--primary); margin-bottom: 8px; }
+.notfound-title { font-size: 20px; font-weight: 600; color: var(--text); margin-bottom: 8px; }
+.notfound-text  { font-size: 14px; color: var(--text-3); margin-bottom: 24px; }
